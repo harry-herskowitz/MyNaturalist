@@ -13,7 +13,7 @@ import { useTheme } from '../theme.js'
 export default function Home() {
   const [searchParams] = useSearchParams()
   useTheme(searchParams)
-  usePageTitle('Local Nature')
+  usePageTitle('MyNaturalist')
 
   // coords stays null until the visitor shares a location; the default is Richmond, VA
   const [coords, setCoords] = useState(null)
@@ -69,12 +69,12 @@ export default function Home() {
       'No observations found. Try a larger radius, a different category, or a wider confirmation level.'
   } else {
     const where = coords ? 'your location' : 'the default location'
-    message = `${data.length} recent observations${describeFilters(filters)} within ${radius} km of ${where}`
+    message = `${data.length} recent iNaturalist observations${describeFilters(filters)} within ${radius} km of ${where}`
   }
 
   return (
     <>
-      <Banner title='Local Nature' status={message} isError={isError} />
+      <Banner title='MyNaturalist' status={message} isError={isError} />
 
       <div className='controls'>
         <button className='primary' onClick={locate} disabled={locating}>

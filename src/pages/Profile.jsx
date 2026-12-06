@@ -16,7 +16,7 @@ export default function Profile() {
 
   const user = (searchParams.get('user') ?? '').trim()
   const valid = user !== '' && isValidUsername(user)
-  usePageTitle(user ? `${user} · Nature Profile` : 'Nature Profile')
+  usePageTitle(user ? `${user} · MyNaturalist Profile` : 'MyNaturalist Profile')
 
   // A person's newest uploads usually aren't confirmed yet, so default to any grade
   const [filters, setFilters] = useState({

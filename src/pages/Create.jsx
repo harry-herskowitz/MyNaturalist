@@ -6,7 +6,7 @@ import { usePageTitle } from '../usePageTitle.js'
 import Footer from '../components/Footer.jsx'
 
 export default function Create() {
-  usePageTitle('Create Profile · Local Nature')
+  usePageTitle('Create Profile · MyNaturalist')
   const navigate = useNavigate()
 
   const [user, setUser] = useState('')
@@ -41,7 +41,7 @@ export default function Create() {
 
   return (
     <div className='create-page'>
-      <Link to='/'>&larr; Back to Local Nature</Link>
+      <Link to='/'>&larr; Back to Home Page</Link>
       <h1>Create profile</h1>
       <p className='lead'>
         Pick an iNaturalist username and a color theme, then open your profile
