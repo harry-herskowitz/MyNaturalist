@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { useSearchParams } from 'react-router-dom'
 import Banner from '../components/Banner.jsx'
+import CopyLinkButton from '../components/CopyLinkButton.jsx'
 import FilterSelects from '../components/FilterSelects.jsx'
 import ObservationGrid from '../components/ObservationGrid.jsx'
 import Footer from '../components/Footer.jsx'
@@ -51,10 +52,17 @@ export default function Profile() {
   return (
     <>
       <Banner
-        title={user ? `${user}'s observations` : 'MyNaturalist Profile'}
+        title={user ? `${user}'s observations` : 'Nature Profile'}
         status={message}
         isError={isError}
-      />
+      >
+        {valid && (
+          <CopyLinkButton
+            getUrl={() => window.location.href}
+            label='Copy profile link'
+          />
+        )}
+      </Banner>
 
       <div className='controls'>
         <FilterSelects
