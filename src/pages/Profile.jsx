@@ -45,13 +45,13 @@ export default function Profile() {
     message =
       'No observations found. Check the username, or try different filters.'
   } else {
-    message = `${data.length} most recent observations`
+    message = `${data.length} most recent iNaturalist observations`
   }
 
   return (
     <>
       <Banner
-        title={user ? `${user}'s observations` : 'Nature Profile'}
+        title={user ? `${user}'s observations` : 'MyNaturalist Profile'}
         status={message}
         isError={isError}
       />
